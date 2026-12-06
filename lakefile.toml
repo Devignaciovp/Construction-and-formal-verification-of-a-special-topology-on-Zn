@@ -1,0 +1,20 @@
+name = "marcuswyse"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["MarcusWyse"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+autoImplicit = false
+# Mathlib's standard set of style linters (https://mathlib.org/contribute/style.html).
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0-rc1"
+
+[[lean_lib]]
+name = "MarcusWyse"

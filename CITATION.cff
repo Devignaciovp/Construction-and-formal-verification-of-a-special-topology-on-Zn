@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "The Marcus–Wyse topology on Z^n: a Lean 4 formalization"
+type: software
+version: "0.1.0"
+license: Apache-2.0
+abstract: >-
+  Lean 4 formalization, on top of Mathlib, of the topology of Problem 5712 of the American
+  Mathematical Monthly (D. Marcus, 1970), known as the Marcus–Wyse topology, on the integer
+  lattice Z^n, and of the characterization of its connected subsets, following the paper
+  "Construction and formal verification of a special topology on Z^n: characterization of
+  connected subsets" by I. Vega-Páez.
+authors:
+  - given-names: Ignacio
+    family-names: Vega-Páez
+    affiliation: "Department of Computer Science, Center for Research and Advanced Studies of the National Polytechnic Institute (CINVESTAV-IPN)"
+    orcid: "https://orcid.org/0009-0006-7470-5208"
+keywords:
+  - Marcus–Wyse topology
+  - digital topology
+  - integer lattice
+  - connectedness
+  - formal proof
+references:
+  - type: article
+    title: "Construction and formal verification of a special topology on Z^n: characterization of connected subsets"
+    authors:
+      - given-names: Ignacio
+        family-names: Vega-Páez
+    year: 2026
+    status: preprint
+    url: "https://arxiv.org/abs/2610.39354"
+    doi: "10.48550/arXiv.2610.39354"
+    identifiers:
+      - type: other
+        value: "arXiv:2610.39354"
+        description: "arXiv identifier"
