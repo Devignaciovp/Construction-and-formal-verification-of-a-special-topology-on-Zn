@@ -3,7 +3,9 @@ message: "If you use this software, please cite it as below."
 title: "The Marcus–Wyse topology on Z^n: a Lean 4 formalization"
 type: software
 version: "0.1.0"
+date-released: 2026-12-08
 license: Apache-2.0
+repository-code: "https://github.com/Devignaciovp/Construction-and-formal-verification-of-a-special-topology-on-Zn"
 abstract: >-
   Lean 4 formalization, on top of Mathlib, of the topology of Problem 5712 of the American
   Mathematical Monthly (D. Marcus, 1970), known as the Marcus–Wyse topology, on the integer
